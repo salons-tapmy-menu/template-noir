@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="bg" data-preset="noir" data-stripe="pole" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запази час</title>
+  <meta name="theme-color" content="#000000" data-dark="#000000" data-light="#F6F6F3">
+  <!-- salon.js connects this site to the salon's data on the platform (written by the platform) -->
+  <script src="salon.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@400;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="mark" href="index.html" data-salon="name"></a>
+      <nav>
+        <span data-theme-slot></span>
+        <button class="lang" data-lang-toggle type="button">EN</button>
+        <a class="btn small" href="book.html" data-t="book">Запази час</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1 data-salon="name"></h1>
+        <div class="sub">
+          <span class="kind" id="kind"></span>
+          <p class="tag" id="tagline"></p>
+        </div>
+        <div class="cta">
+          <a class="btn" href="book.html" data-t="book">Запази час</a>
+          <span class="meta" id="hero-meta"></span>
+        </div>
+        <div id="hero-promo"></div>
+      </div>
+    </section>
+    <div class="pole" aria-hidden="true"></div>
+
+    <section class="section" id="services">
+      <div class="wrap cols">
+        <div>
+          <h2 data-t="services">Услуги</h2>
+          <p class="lead" data-t="servicesLead"></p>
+        </div>
+        <ul class="board" id="board"><li class="loading">…</li></ul>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="wrap">
+        <h2 data-t="team">Екипът</h2>
+        <p class="lead" data-t="teamLead"></p>
+        <div class="team" id="team-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="products" hidden>
+      <div class="wrap">
+        <h2 data-t="products">Продукти</h2>
+        <p class="lead" data-t="productsLead"></p>
+        <div class="products" id="product-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="wrap cols">
+        <div class="contact" id="contact"></div>
+        <div>
+          <h2 data-t="hoursTitle">Работно време</h2>
+          <table class="hours" id="hours"></table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span id="foot-name"></span>
+      <a class="link" href="book.html" data-t="book">Запази час</a>
+    </div>
+  </footer>
+  <script>SALON.load('home');</script>
+</body>
+</html>
