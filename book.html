@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bg" data-preset="noir" data-stripe="pole" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Запази час</title>
+  <meta name="theme-color" content="#000000" data-dark="#000000" data-light="#F6F6F3">
+  <!-- salon.js connects this site to the salon's data on the platform (written by the platform) -->
+  <script src="salon.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Manrope:wght@400;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="mark" href="index.html" data-salon="name"></a>
+      <nav><span data-theme-slot></span><button class="lang" data-lang-toggle type="button">EN</button></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="flow-head">
+      <h1 data-t="flowTitle">Запази час</h1>
+      <div class="progress" aria-hidden="true"><div class="pole" id="bar"></div></div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+    <div id="promo" style="margin-top:18px"></div>
+
+    <div class="flow">
+      <section class="panel" id="panel" aria-live="polite"></section>
+
+      <aside class="summary" id="summary">
+        <h2 data-t="summary"></h2>
+        <dl>
+          <div><dt data-t="service"></dt><dd id="s-service">—</dd></div>
+          <div><dt data-t="barber"></dt><dd id="s-barber">—</dd></div>
+          <div><dt data-t="when"></dt><dd id="s-when">—</dd></div>
+          <div class="total"><dt data-t="total"></dt><dd><b id="s-total">—</b></dd></div>
+        </dl>
+        <p class="saving" id="s-saving" hidden></p>
+        <div class="mobile-line" id="s-mobile"></div>
+        <p class="pay" data-t="payInShop"></p>
+        <button class="btn" id="next" type="button" disabled></button>
+      </aside>
+    </div>
+  </main>
+  <script>SALON.load('book');</script>
+</body>
+</html>
